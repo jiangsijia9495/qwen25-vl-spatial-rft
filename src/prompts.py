@@ -26,5 +26,5 @@ def build_spatial_qa_prompt(question: str, options: list[str]) -> str:
         f"{question}\n{formatted_opts}\n"
         "Select the single best option letter (e.g., A, B, C, or D) inside <answer>...</answer>:\n"
         "<think>brief spatial reasoning</think>\n"
-        "<answer>A</answer>"
+        "<answer>LETTER</answer>"
     )
